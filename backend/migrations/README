@@ -1,0 +1,8 @@
+Alembic revision scripts live in versions/. Run migrations from the backend folder:
+
+    alembic upgrade head
+
+The initial scaffold migration creates the schema from the SQLAlchemy metadata.
+For subsequent schema changes, generate and review a new revision with:
+
+    alembic revision --autogenerate -m "describe the schema change"

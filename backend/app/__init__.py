@@ -1,0 +1,1 @@
+"""AgriChain FastAPI application."""

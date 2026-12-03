@@ -1,0 +1,10 @@
+{
+  "name": "AgriChain Tamil Nadu",
+  "short_name": "AgriChain",
+  "description": "A fair farm-to-consumer marketplace for Tamil Nadu.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAF7",
+  "theme_color": "#166534",
+  "icons": []
+}
